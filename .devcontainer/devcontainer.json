@@ -3,7 +3,16 @@
 {
 	"name": "Node.js",
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
-	"image": "mcr.microsoft.com/devcontainers/javascript-node:5-26-trixie"
+	"image": "mcr.microsoft.com/devcontainers/javascript-node:5-26-trixie",
+	"features": {
+		"ghcr.io/devcontainers/features/node:2": {
+			"nodeGypDependencies": true,
+			"installYarnUsingApt": true,
+			"version": "22",
+			"npmVersion": "10.9.0",
+			"pnpmVersion": "latest"
+		}
+	}
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},
