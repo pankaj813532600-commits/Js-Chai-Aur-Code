@@ -2,3 +2,4 @@
 console.log(typeof "pankaj")   //string
 console.log(typeof null)    //object
 console.log(typeof undefined)   //undefined
+
