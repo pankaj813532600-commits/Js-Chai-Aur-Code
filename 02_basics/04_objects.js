@@ -34,3 +34,18 @@ console.log(Object.entries(tinderUser))
 
 console.log(tinderUser.hasOwnProperty('isLoggedIn'))
 console.log(tinderUser.hasOwnProperty('isLogged'))
+
+//Destructuring of objects
+
+const course = {
+    coursename : "js in hindi",
+    price : "999",
+    courseInstructor : "hitesh"
+}
+//course.courseInstructor => hitesh
+
+const {courseInstructor} = course
+console.log(courseInstructor);
+
+const {price:amount} = course
+console.log(amount);
