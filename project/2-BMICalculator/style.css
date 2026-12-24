@@ -17,7 +17,7 @@
   margin-top: 25px;
 }
 
-#results {
+#result {
   font-size: 35px;
   margin-left: 90px;
   margin-top: 20px;
@@ -30,7 +30,7 @@ button {
   margin-left: 90px;
   margin-top: 25px;
   background-color: #fff;
-  padding: 1px 30px;
+  padding: 1px 18px;
   border-radius: 8px;
   color: #212121;
   text-decoration: none;
