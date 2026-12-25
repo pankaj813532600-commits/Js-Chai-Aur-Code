@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #414141; color: aliceblue;">
+    <h1>Chai aur Javascript</h1>
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+</body>
+<script>
+    // const sayDate = function(str){
+    //     console.log(str,Date.now())
+    // }
+    // const Interval = setInterval(sayDate,2000, "Pankaj")    //giving input to the function
+
+    document.querySelector('#start').addEventListener('click', function(){
+        var date = function(){
+            console.log("Pankaj",Date.now())
+        }
+        print = setInterval(date,1000)
+    })
+
+    document.querySelector('#stop').addEventListener('click',function(){
+        console.log('stop clicked')
+        clearInterval(print)
+    })
+
+</script>
+</html>
