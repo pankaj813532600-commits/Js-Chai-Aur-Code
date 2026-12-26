@@ -57,6 +57,7 @@ Object.setPrototypeOf(TeachingSupport,Teacher)        //classicly sets __proto__
 
 let anotherUserName = "Pankaj                 "
 String.prototype.trueLength = function(name){
+    console.log(this)
     console.log(`True length is ${this.trim().length}`)
 }
 
